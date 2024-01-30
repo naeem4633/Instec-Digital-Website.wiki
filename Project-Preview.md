@@ -1,4 +1,3 @@
-Images:
 ![1](https://github.com/naeem4633/Instec-Digital-Website/assets/91604353/e68a49c9-0471-4ecc-96f4-8ea025190296)
 
 ![5](https://github.com/naeem4633/Instec-Digital-Website/assets/91604353/fd79d42e-6e5e-473f-b4d3-ce29593e8174)
